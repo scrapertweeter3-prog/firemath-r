@@ -10,7 +10,7 @@ fire_savings_rate(income, expenses)
 \item{portfolio}{Starting portfolio in dollars.}
 \item{spending}{Annual spending in dollars.}
 \item{real_return}{Constant real return, percent.}
-\item{years}{Horizon in years.}
+\item{years}{Non-negative whole number of years. A zero-year horizon makes no withdrawals.}
 \item{income}{Annual income.}
 \item{expenses}{Annual expenses.}
 }
