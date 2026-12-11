@@ -1,8 +1,9 @@
 fire_math <- function(portfolio, spending, real_return = 4, years = 50) {
-  stopifnot(portfolio > 0, spending > 0)
+  stopifnot(portfolio > 0, spending > 0, is.numeric(years), length(years) == 1L,
+            is.finite(years), years >= 0, years == trunc(years))
   rate <- real_return / 100
   success <- 0
-  for (s in 1:years) {
+  for (s in seq_len(years)) {
     bal <- portfolio * (1 + rate)^s - spending * (((1 + rate)^s - 1) / rate)
     if (bal >= 0) success <- success + 1
   }
