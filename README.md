@@ -12,7 +12,7 @@ fire_math(1000000, 40000, real_return = 4, years = 50)
 # $initial_withdrawal_pct 4  $years_survived 50  $survives_full_horizon TRUE
 
 fire_savings_rate(80000, 48000)
-# $savings_rate 0.4  $years_to_fi_at_4pct 27.1
+# $savings_rate 0.4  $years_to_fi_at_4pct 23.4
 ```
 
 ## Install

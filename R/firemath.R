@@ -15,6 +15,6 @@ fire_savings_rate <- function(income, expenses) {
   stopifnot(income > 0, expenses >= 0, expenses < income)
   sr <- 1 - expenses / income
   list(savings_rate = round(sr, 4),
-       years_to_fi_at_4pct = round(log(1 + 25 * (1 - sr) / sr) /
-                                   log(1.04), 1))
+       years_to_fi_at_4pct = round(log1p(25 * expenses * 0.04 / (income - expenses)) /
+                                   log1p(0.04), 1))
 }
